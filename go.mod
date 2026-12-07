@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/gowebpki/jcs v1.0.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
